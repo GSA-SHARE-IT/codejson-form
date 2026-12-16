@@ -9,6 +9,10 @@ textarea {
     margin-bottom: 10px;
 }
 
+.formio-component-select .choices__list--dropdown .choices__input--cloned {
+    float: none;
+}
+
 .auto-generation,
 .exemptions {
     border-radius: 15px;
