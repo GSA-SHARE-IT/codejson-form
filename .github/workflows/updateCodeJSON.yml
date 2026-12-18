@@ -23,7 +23,7 @@ jobs:
           fetch-depth: 0
 
       - name: Update code.json
-        uses: gsa-share-it/automated-codejson-form@main
+        uses: GSA-SHARE-IT/codejson-action@main
         with:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BRANCH: "main"
